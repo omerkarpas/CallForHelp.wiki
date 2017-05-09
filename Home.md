@@ -15,13 +15,3 @@ Hover, selected and disabled capabilities are all implemented as part of the cha
 
 ## **App.Config**
 You need to set all values in the App.config in order for it to work
-    <add key="TwilloNumber" value="" />
-    <add key="AccountSid" value="" />
-    <add key="AuthToken" value="" />
-    <add key="Helper1Number" value="" />
-    <add key="Helper2Number" value="" />
-    <add key="Helper3Number" value="" />
-    <add key="Helper4Number" value="" />
-    <add key="Helper4Number" value="" />
-    <add key="DefaultRingState" value="True" />
-    <add key="DefaultSmsState" value="False" />
