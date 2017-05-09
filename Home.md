@@ -15,3 +15,8 @@ Hover, selected and disabled capabilities are all implemented as part of the cha
 
 ## **App.Config**
 You need to set all values in the App.config in order for it to work
+
+## **Arduino**
+The project contains the Arduino sketch you need to load to the Arduino board.
+
+You will need Arduino USB driver in order of the program to work even if you already have the board loaded with the sketch.
